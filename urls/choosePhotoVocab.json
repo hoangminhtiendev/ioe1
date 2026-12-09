@@ -14627,7 +14627,7 @@
         "imageNames": [
           "The train is in the box.",
           "The train is in the bike.",
-          "The train is in the ball."
+          "The train is in the bus."
         ],
         "correctIndex": 0,
         "hint": "The train is in the box.: Tàu hỏa đồ chơi ở trong hộp."
@@ -14864,8 +14864,8 @@
         ],
         "imageNames": [
           "The kite is in the box.",
-          "The kite is in the ball.",
-          "The kite is in the bike."
+          "The kite is in the bike.",
+          "The kite is in the bed."
         ],
         "correctIndex": 0,
         "hint": "The kite is in the box.: Con diều ở trong hộp."
@@ -14898,7 +14898,7 @@
         ],
         "imageNames": [
           "The ball is in the box.",
-          "The ball is in the ball.",
+          "The ball is in the backpack.",
           "The ball is in the bike."
         ],
         "correctIndex": 0,
@@ -14914,9 +14914,9 @@
           ""
         ],
         "imageNames": [
-          "The robot is in the bike.",
+          "The robot is in the bath.",
           "The robot is in the box.",
-          "The robot is in the ball."
+          "The robot is in the bike."
         ],
         "correctIndex": 1,
         "hint": "The robot is in the box.: Người máy ở trong hộp."
@@ -15016,8 +15016,8 @@
           ""
         ],
         "imageNames": [
-          "The plane is in the ball.",
           "The plane is in the bike.",
+          "The plane is in the bakery.",
           "The plane is in the box."
         ],
         "correctIndex": 2,
@@ -15069,7 +15069,7 @@
         "imageNames": [
           "The robot is in the box.",
           "The robot is in the bike.",
-          "The robot is in the ball."
+          "The robot is in the bench."
         ],
         "correctIndex": 0,
         "hint": "The robot is in the box.: Người máy ở trong hộp."
@@ -15186,9 +15186,9 @@
           ""
         ],
         "imageNames": [
-          "The car is in the bike.",
+          "The car is in the bag.",
           "The car is in the box.",
-          "The car is in the ball."
+          "The car is in the bike."
         ],
         "correctIndex": 1,
         "hint": "The car is in the box.: Ô tô đồ chơi ở trong hộp."
@@ -15271,7 +15271,7 @@
           ""
         ],
         "imageNames": [
-          "The plane is in the ball.",
+          "The plane is in the bus.",
           "The plane is in the box.",
           "The plane is in the bike."
         ],
@@ -15493,7 +15493,7 @@
         ],
         "imageNames": [
           "The doll is in the box.",
-          "The doll is in the ball.",
+          "The doll is in the bucket.",
           "The doll is in the bike."
         ],
         "correctIndex": 0,
@@ -15510,7 +15510,7 @@
         ],
         "imageNames": [
           "The teddy bear is in the bike.",
-          "The teddy bear is in the ball.",
+          "The teddy bear is in the barn.",
           "The teddy bear is in the box."
         ],
         "correctIndex": 2,
@@ -15594,9 +15594,9 @@
           ""
         ],
         "imageNames": [
-          "The car is in the ball.",
+          "The car is in the bike.",
           "The car is in the box.",
-          "The car is in the bike."
+          "The car is in the bucket."
         ],
         "correctIndex": 1,
         "hint": "The car is in the box.: Ô tô đồ chơi ở trong hộp."
@@ -23596,8 +23596,8 @@
         ],
         "imageNames": [
           "Dad is in the kitchen.",
-          "Dad is in the kitten.",
-          "Dad is in the kangaroo."
+          "Dad is in the karate.",
+          "Dad is in the kettle."
         ],
         "correctIndex": 0,
         "hint": "Dad is in the kitchen.: Bố ở trong nhà bếp."
@@ -23902,8 +23902,8 @@
         ],
         "imageNames": [
           "Dad is in the kitchen.",
-          "Dad is in the knee.",
-          "Dad is in the kitten."
+          "Dad is in the karate.",
+          "Dad is in the keyboard."
         ],
         "correctIndex": 0,
         "hint": "Dad is in the kitchen.: Bố ở trong nhà bếp."
@@ -24479,9 +24479,9 @@
           ""
         ],
         "imageNames": [
-          "Dad is in the grass.",
+          "Dad is in the glue.",
           "Dad is in the garden.",
-          "Dad is in the grandma."
+          "Dad is in the globe."
         ],
         "correctIndex": 1,
         "hint": "Dad is in the garden.: Bố ở trong khu vườn."

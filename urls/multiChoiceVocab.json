@@ -3567,7 +3567,7 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/dadiswashingthecar.mp3",
         "choices": [
           "A. Dad is washing the car.",
-          "B. Dad is washing the crayon.",
+          "B. Dad is washing the clock.",
           "C. Dad is washing the cup.",
           "D. Dad is washing the cow."
         ],
@@ -3735,7 +3735,7 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/mumishuggingthebaby.mp3",
         "choices": [
           "A. Mum is hugging the baby.",
-          "B. Mum is hugging the bike.",
+          "B. Mum is hugging the bee.",
           "C. Mum is hugging the brother.",
           "D. Mum is hugging the boy."
         ],
@@ -4596,8 +4596,8 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/icanbrushmyteeth.mp3",
         "choices": [
           "A. I can brush my turtle.",
-          "B. I can brush my teacher.",
-          "C. I can brush my toy.",
+          "B. I can brush my turkey.",
+          "C. I can brush my tortoise.",
           "D. I can brush my teeth."
         ],
         "correctAnswerIndex": 3,
@@ -4862,9 +4862,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/icanwashmyface.mp3",
         "choices": [
           "A. I can wash my foot.",
-          "B. I can wash my fan.",
+          "B. I can wash my fingers.",
           "C. I can wash my face.",
-          "D. I can wash my flower."
+          "D. I can wash my four."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. I can wash my face.\n👉 🎧 Bài nghe: I can wash my face.\nMình có thể rửa mặt."
@@ -5233,9 +5233,9 @@
         "questionAudioUrl": "",
         "choices": [
           "A. The teddy bear is in the box.",
-          "B. The teddy bear is in the bike.",
-          "C. The teddy bear is in the block.",
-          "D. The teddy bear is in the ball."
+          "B. The teddy bear is in the book.",
+          "C. The teddy bear is in the board.",
+          "D. The teddy bear is in the bike."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. The teddy bear is in the box.\n👉 The teddy bear is in the box.\nGấu bông ở trong hộp."
@@ -5274,10 +5274,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/therobotisinthebox.mp3",
         "choices": [
-          "A. The robot is in the bag.",
+          "A. The robot is in the birthday.",
           "B. The robot is in the box.",
           "C. The robot is in the bike.",
-          "D. The robot is in the ball."
+          "D. The robot is in the bucket."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. The robot is in the box.\n👉 🎧 Bài nghe: The robot is in the box.\nNgười máy ở trong hộp."
@@ -5401,9 +5401,9 @@
         "questionAudioUrl": "",
         "choices": [
           "A. The robot is in the box.",
-          "B. The robot is in the ball.",
+          "B. The robot is in the bed.",
           "C. The robot is in the bike.",
-          "D. The robot is in the basket."
+          "D. The robot is in the book."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. The robot is in the box.\n👉 The robot is in the box.\nNgười máy ở trong hộp."
@@ -5470,9 +5470,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/thetrainisinthebox.mp3",
         "choices": [
-          "A. The train is in the boat.",
+          "A. The train is in the bag.",
           "B. The train is in the bike.",
-          "C. The train is in the ball.",
+          "C. The train is in the bus.",
           "D. The train is in the box."
         ],
         "correctAnswerIndex": 3,
@@ -5666,9 +5666,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/theplaneisinthebox.mp3",
         "choices": [
-          "A. The plane is in the ball.",
-          "B. The plane is in the bike.",
-          "C. The plane is in the boat.",
+          "A. The plane is in the bike.",
+          "B. The plane is in the backpack.",
+          "C. The plane is in the bench.",
           "D. The plane is in the box."
         ],
         "correctAnswerIndex": 3,
@@ -7207,9 +7207,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/thesnakeisinthetree.mp3",
         "choices": [
           "A. The snake is in the tree.",
-          "B. The snake is in the teacher.",
-          "C. The snake is in the tiger.",
-          "D. The snake is in the toe."
+          "B. The snake is in the train.",
+          "C. The snake is in the teapot.",
+          "D. The snake is in the tub."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. The snake is in the tree.\n👉 🎧 Bài nghe: The snake is in the tree.\nCon rắn ở trên cây."
@@ -8900,7 +8900,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/dadisinthegarden.mp3",
         "choices": [
-          "A. Dad is in the goldfish.",
+          "A. Dad is in the glue.",
           "B. Dad is in the garden.",
           "C. Dad is in the grass.",
           "D. Dad is in the globe."
@@ -9691,10 +9691,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/canyourideabike.mp3",
         "choices": [
-          "A. Can you ride a blanket?",
-          "B. Can you ride a barn?",
+          "A. Can you ride a bat?",
+          "B. Can you ride a bicycle?",
           "C. Can you ride a bike?",
-          "D. Can you ride a basket?"
+          "D. Can you ride a butterfly?"
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. Can you ride a bike?\n👉 🎧 Bài nghe: Can you ride a bike?\nBạn biết đạp xe không?"
@@ -9763,8 +9763,8 @@
         "choices": [
           "A. Let's fly a kitten.",
           "B. Let's fly a kite.",
-          "C. Let's fly a kitchen.",
-          "D. Let's fly a king."
+          "C. Let's fly a koala.",
+          "D. Let's fly a kangaroo."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. Let's fly a kite.\n👉 🎧 Bài nghe: Let's fly a kite.\nChúng mình cùng thả diều nhé."
@@ -10398,9 +10398,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/imwearingadress.mp3",
         "choices": [
-          "A. I'm wearing a desk.",
-          "B. I'm wearing a drum.",
-          "C. I'm wearing a dancer.",
+          "A. I'm wearing a nine.",
+          "B. I'm wearing a top.",
+          "C. I'm wearing a belt.",
           "D. I'm wearing a dress."
         ],
         "correctAnswerIndex": 3,
@@ -10510,9 +10510,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/imwearingacap.mp3",
         "choices": [
-          "A. I'm wearing a computer.",
+          "A. I'm wearing a costume.",
           "B. I'm wearing a cap.",
-          "C. I'm wearing a crab.",
+          "C. I'm wearing a tracksuit.",
           "D. I'm wearing a coat."
         ],
         "correctAnswerIndex": 1,
@@ -10933,7 +10933,7 @@
           "A. I'm wearing a scarf.",
           "B. I'm wearing a sweater.",
           "C. I'm wearing a skirt.",
-          "D. I'm wearing a street."
+          "D. I'm wearing a seven."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. I'm wearing a skirt.\n👉 🎧 Bài nghe: I'm wearing a skirt.\nMình đang mặc chân váy."
