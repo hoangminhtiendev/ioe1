@@ -1138,7 +1138,7 @@
         "imageNames": [
           "The boy can wave.",
           "The boy can walk.",
-          "The boy can wear."
+          "The boy can write."
         ],
         "correctIndex": 1,
         "hint": "The boy can walk.: Bạn trai biết đi bộ."
@@ -1255,8 +1255,8 @@
           ""
         ],
         "imageNames": [
-          "The girl can call.",
-          "The girl can cry.",
+          "The girl can climb.",
+          "The girl can count.",
           "The girl can clap."
         ],
         "correctIndex": 2,
@@ -1272,9 +1272,9 @@
           ""
         ],
         "imageNames": [
-          "The girl can rest.",
+          "The girl can ride.",
           "The girl can read.",
-          "The girl can repeat."
+          "The girl can run."
         ],
         "correctIndex": 1,
         "hint": "The girl can read.: Bạn gái biết đọc."
@@ -1357,7 +1357,7 @@
           ""
         ],
         "imageNames": [
-          "The boy can drop.",
+          "The boy can dance.",
           "The boy can draw.",
           "The boy can drive."
         ],
@@ -1425,8 +1425,8 @@
           ""
         ],
         "imageNames": [
-          "The boy can call.",
-          "The boy can cry.",
+          "The boy can count.",
+          "The boy can cook.",
           "The boy can clap."
         ],
         "correctIndex": 2,
@@ -1460,7 +1460,7 @@
         ],
         "imageNames": [
           "The girl can wave.",
-          "The girl can watch.",
+          "The girl can whistle.",
           "The girl can write."
         ],
         "correctIndex": 2,
@@ -1477,7 +1477,7 @@
         ],
         "imageNames": [
           "The girl can walk.",
-          "The girl can work.",
+          "The girl can whistle.",
           "The girl can wave."
         ],
         "correctIndex": 0,
@@ -1664,8 +1664,8 @@
         ],
         "imageNames": [
           "The boy can read.",
-          "The boy can repeat.",
-          "The boy can rest."
+          "The boy can run.",
+          "The boy can ride."
         ],
         "correctIndex": 0,
         "hint": "The boy can read.: Bạn trai biết đọc."
@@ -1816,8 +1816,8 @@
           ""
         ],
         "imageNames": [
-          "The boy can call.",
-          "The boy can cry.",
+          "The boy can count.",
+          "The boy can climb.",
           "The boy can clap."
         ],
         "correctIndex": 2,
@@ -1867,7 +1867,7 @@
           ""
         ],
         "imageNames": [
-          "The boy can collect.",
+          "The boy can climb.",
           "The boy can count.",
           "The boy can clap."
         ],
@@ -1886,7 +1886,7 @@
         "imageNames": [
           "The girl can read.",
           "The girl can ride.",
-          "The girl can repeat."
+          "The girl can run."
         ],
         "correctIndex": 0,
         "hint": "The girl can read.: Bạn gái biết đọc."
@@ -1937,7 +1937,7 @@
         "imageNames": [
           "The girl can clap.",
           "The girl can count.",
-          "The girl can collect."
+          "The girl can climb."
         ],
         "correctIndex": 1,
         "hint": "The girl can count.: Bạn gái biết đếm."
@@ -2106,7 +2106,7 @@
         ],
         "imageNames": [
           "The boy can ride.",
-          "The boy can repeat.",
+          "The boy can run.",
           "The boy can read."
         ],
         "correctIndex": 2,
@@ -2190,8 +2190,8 @@
           ""
         ],
         "imageNames": [
-          "The boy can drop.",
-          "The boy can dream.",
+          "The boy can dance.",
+          "The boy can count.",
           "The boy can draw."
         ],
         "correctIndex": 2,
@@ -2225,7 +2225,7 @@
         ],
         "imageNames": [
           "The girl can draw.",
-          "The girl can dress.",
+          "The girl can dance.",
           "The girl can drive."
         ],
         "correctIndex": 0,
@@ -4271,7 +4271,7 @@
           ""
         ],
         "imageNames": [
-          "This is my nest.",
+          "This is my calculator.",
           "This is my neck.",
           "This is my notebook."
         ],
@@ -5706,7 +5706,7 @@
           ""
         ],
         "imageNames": [
-          "I like paper.",
+          "I like orange.",
           "I like purple.",
           "I like pink."
         ],
@@ -5793,7 +5793,7 @@
         "imageNames": [
           "The balloon is purple.",
           "The balloon is pink.",
-          "The balloon is present."
+          "The balloon is green."
         ],
         "correctIndex": 0,
         "hint": "The balloon is purple.: Quả bóng bay có màu tím."
@@ -6472,7 +6472,7 @@
         ],
         "imageNames": [
           "The balloon is pink.",
-          "The balloon is plus.",
+          "The balloon is blue.",
           "The balloon is purple."
         ],
         "correctIndex": 0,
@@ -10057,7 +10057,7 @@
         "imageNames": [
           "I love my brother.",
           "I love my baby.",
-          "I love my butterfly."
+          "I love my butcher."
         ],
         "correctIndex": 0,
         "hint": "I love my brother.: Mình yêu anh/em trai của mình."
@@ -10072,7 +10072,7 @@
           ""
         ],
         "imageNames": [
-          "My brother is top.",
+          "My brother is thin.",
           "My brother is tall.",
           "My brother is tired."
         ],
@@ -10125,7 +10125,7 @@
         "imageNames": [
           "My father is two.",
           "My father is tall.",
-          "My father is top."
+          "My father is thin."
         ],
         "correctIndex": 1,
         "hint": "My father is tall.: Bố của mình cao."
@@ -10276,9 +10276,9 @@
           ""
         ],
         "imageNames": [
-          "Dad is dropping.",
+          "Dad is dancing.",
           "Dad is drawing.",
-          "Dad is dancing."
+          "Dad is dim."
         ],
         "correctIndex": 1,
         "hint": "Dad is drawing.: Bố đang vẽ."
@@ -10311,8 +10311,8 @@
         ],
         "imageNames": [
           "I love my mother.",
-          "I love my moon.",
-          "I love my mouth."
+          "I love my magician.",
+          "I love my mum."
         ],
         "correctIndex": 0,
         "hint": "I love my mother.: Mình yêu mẹ của mình."
@@ -10378,7 +10378,7 @@
           ""
         ],
         "imageNames": [
-          "I play with my garden.",
+          "I play with my guard.",
           "I play with my grandfather.",
           "I play with my grandmother."
         ],
@@ -10464,7 +10464,7 @@
         ],
         "imageNames": [
           "This is my grandfather.",
-          "This is my grass.",
+          "This is my grandpa.",
           "This is my grandmother."
         ],
         "correctIndex": 2,
@@ -10514,9 +10514,9 @@
           ""
         ],
         "imageNames": [
-          "I love my family.",
+          "I love my fisherman.",
           "I love my father.",
-          "I love my fox."
+          "I love my farmer."
         ],
         "correctIndex": 1,
         "hint": "I love my father.: Mình yêu bố của mình."
@@ -10531,8 +10531,8 @@
           ""
         ],
         "imageNames": [
-          "I play with my money.",
-          "I play with my market.",
+          "I play with my magician.",
+          "I play with my man.",
           "I play with my mother."
         ],
         "correctIndex": 2,
@@ -10549,8 +10549,8 @@
         ],
         "imageNames": [
           "I love my sister.",
-          "I love my short.",
-          "I love my small."
+          "I love my singer.",
+          "I love my shopkeeper."
         ],
         "correctIndex": 0,
         "hint": "I love my sister.: Mình yêu chị/em gái của mình."
@@ -10583,8 +10583,8 @@
         ],
         "imageNames": [
           "I love my sister.",
-          "I love my short.",
-          "I love my small."
+          "I love my son.",
+          "I love my sailor."
         ],
         "correctIndex": 0,
         "hint": "I love my sister.: Mình yêu chị/em gái của mình."
@@ -10616,9 +10616,9 @@
           ""
         ],
         "imageNames": [
-          "I play with my small.",
+          "I play with my son.",
           "I play with my sister.",
-          "I play with my short."
+          "I play with my soldier."
         ],
         "correctIndex": 1,
         "hint": "I play with my sister.: Mình chơi cùng chị/em gái của mình."
@@ -10634,7 +10634,7 @@
         ],
         "imageNames": [
           "I play with my grandmother.",
-          "I play with my guitar.",
+          "I play with my grandma.",
           "I play with my grandfather."
         ],
         "correctIndex": 2,
@@ -10703,7 +10703,7 @@
         "imageNames": [
           "I love my grandmother.",
           "I love my grandfather.",
-          "I love my guitar."
+          "I love my grandma."
         ],
         "correctIndex": 0,
         "hint": "I love my grandmother.: Mình yêu bà của mình."
@@ -10752,7 +10752,7 @@
           ""
         ],
         "imageNames": [
-          "I play with my bakery.",
+          "I play with my beekeeper.",
           "I play with my baby.",
           "I play with my brother."
         ],
@@ -10939,7 +10939,7 @@
           ""
         ],
         "imageNames": [
-          "I love my globe.",
+          "I love my grandpa.",
           "I love my grandfather.",
           "I love my grandmother."
         ],
@@ -11009,7 +11009,7 @@
         "imageNames": [
           "My mother is tall.",
           "My mother is two.",
-          "My mother is top."
+          "My mother is thin."
         ],
         "correctIndex": 0,
         "hint": "My mother is tall.: Mẹ của mình cao."
@@ -11041,8 +11041,8 @@
           ""
         ],
         "imageNames": [
-          "I play with my family.",
-          "I play with my farm.",
+          "I play with my farmer.",
+          "I play with my florist.",
           "I play with my father."
         ],
         "correctIndex": 2,
@@ -11076,8 +11076,8 @@
         ],
         "imageNames": [
           "I love my father.",
-          "I love my family.",
-          "I love my fairy."
+          "I love my fisherman.",
+          "I love my footballer."
         ],
         "correctIndex": 0,
         "hint": "I love my father.: Mình yêu bố của mình."
@@ -11162,7 +11162,7 @@
         "imageNames": [
           "I play with my grandfather.",
           "I play with my grandmother.",
-          "I play with my grass."
+          "I play with my giant."
         ],
         "correctIndex": 1,
         "hint": "I play with my grandmother.: Mình chơi cùng bà của mình."
@@ -12340,9 +12340,9 @@
           ""
         ],
         "imageNames": [
-          "Touch your apple.",
+          "Touch your ankle.",
           "Touch your arm.",
-          "Touch your aunt."
+          "Touch your moustache."
         ],
         "correctIndex": 1,
         "hint": "Touch your arm.: Chạm vào cánh tay của bạn."
@@ -12357,7 +12357,7 @@
           ""
         ],
         "imageNames": [
-          "This is my nest.",
+          "This is my ankle.",
           "This is my neck.",
           "This is my nose."
         ],
@@ -12443,8 +12443,8 @@
         ],
         "imageNames": [
           "Touch your mouth.",
-          "Touch your market.",
-          "Touch your mouse."
+          "Touch your moustache.",
+          "Touch your chin."
         ],
         "correctIndex": 0,
         "hint": "Touch your mouth.: Chạm vào cái miệng của bạn."
@@ -12477,7 +12477,7 @@
         ],
         "imageNames": [
           "I can stamp my feet.",
-          "I can stamp my flower.",
+          "I can stamp my fingers.",
           "I can stamp my face."
         ],
         "correctIndex": 0,
@@ -12595,7 +12595,7 @@
           ""
         ],
         "imageNames": [
-          "I can stamp my fan.",
+          "I can stamp my fingers.",
           "I can stamp my face.",
           "I can stamp my feet."
         ],
@@ -12664,7 +12664,7 @@
         ],
         "imageNames": [
           "Touch your neck.",
-          "Touch your nest.",
+          "Touch your chin.",
           "Touch your nose."
         ],
         "correctIndex": 2,
@@ -12680,9 +12680,9 @@
           ""
         ],
         "imageNames": [
-          "Touch your long.",
+          "Touch your lips.",
           "Touch your leg.",
-          "Touch your lantern."
+          "Touch your throat."
         ],
         "correctIndex": 1,
         "hint": "Touch your leg.: Chạm vào cái chân của bạn."
@@ -12716,7 +12716,7 @@
         "imageNames": [
           "I can touch my nose.",
           "I can touch my neck.",
-          "I can touch my nest."
+          "I can touch my ears."
         ],
         "correctIndex": 0,
         "hint": "I can touch my nose.: Mình có thể chạm vào mũi."
@@ -12782,7 +12782,7 @@
           ""
         ],
         "imageNames": [
-          "Touch your farm.",
+          "Touch your forehead.",
           "Touch your foot.",
           "Touch your face."
         ],
@@ -12818,7 +12818,7 @@
         "imageNames": [
           "Touch your neck.",
           "Touch your nose.",
-          "Touch your notebook."
+          "Touch your head."
         ],
         "correctIndex": 1,
         "hint": "Touch your nose.: Chạm vào cái mũi của bạn."
@@ -12850,8 +12850,8 @@
           ""
         ],
         "imageNames": [
-          "Touch your ant.",
-          "Touch your apple.",
+          "Touch your ankle.",
+          "Touch your hand.",
           "Touch your arm."
         ],
         "correctIndex": 2,
@@ -12988,7 +12988,7 @@
         "imageNames": [
           "This is my arm.",
           "This is my apartment.",
-          "This is my apple."
+          "This is my ankle."
         ],
         "correctIndex": 0,
         "hint": "This is my arm.: Đây là cánh tay của mình."
@@ -13003,7 +13003,7 @@
           ""
         ],
         "imageNames": [
-          "This is my mango.",
+          "This is my neck.",
           "This is my mouth.",
           "This is my map."
         ],
@@ -13106,7 +13106,7 @@
         ],
         "imageNames": [
           "Touch your face.",
-          "Touch your flag.",
+          "Touch your finger.",
           "Touch your foot."
         ],
         "correctIndex": 2,
@@ -13124,7 +13124,7 @@
         "imageNames": [
           "I can touch my neck.",
           "I can touch my nose.",
-          "I can touch my nest."
+          "I can touch my ears."
         ],
         "correctIndex": 1,
         "hint": "I can touch my nose.: Mình có thể chạm vào mũi."
@@ -13156,7 +13156,7 @@
           ""
         ],
         "imageNames": [
-          "Touch your fan.",
+          "Touch your freckles.",
           "Touch your foot.",
           "Touch your face."
         ],
@@ -13174,8 +13174,8 @@
         ],
         "imageNames": [
           "Touch your leg.",
-          "Touch your long.",
-          "Touch your lemonade."
+          "Touch your lips.",
+          "Touch your nose."
         ],
         "correctIndex": 0,
         "hint": "Touch your leg.: Chạm vào cái chân của bạn."
@@ -13192,7 +13192,7 @@
         "imageNames": [
           "This is my long.",
           "This is my leg.",
-          "This is my leaf."
+          "This is my lip."
         ],
         "correctIndex": 1,
         "hint": "This is my leg.: Đây là cái chân của mình."
@@ -13207,7 +13207,7 @@
           ""
         ],
         "imageNames": [
-          "This is my nest.",
+          "This is my lip.",
           "This is my nose.",
           "This is my neck."
         ],
@@ -13241,7 +13241,7 @@
           ""
         ],
         "imageNames": [
-          "Touch your fox.",
+          "Touch your finger.",
           "Touch your foot.",
           "Touch your face."
         ],
@@ -13344,8 +13344,8 @@
         ],
         "imageNames": [
           "Touch your mouth.",
-          "Touch your mum.",
-          "Touch your money."
+          "Touch your moustache.",
+          "Touch your knee."
         ],
         "correctIndex": 0,
         "hint": "Touch your mouth.: Chạm vào cái miệng của bạn."
@@ -16809,7 +16809,7 @@
         ],
         "imageNames": [
           "The goat can row.",
-          "The goat can race.",
+          "The goat can rest.",
           "The goat can run."
         ],
         "correctIndex": 2,
@@ -16825,9 +16825,9 @@
           ""
         ],
         "imageNames": [
-          "The dog can race.",
+          "The dog can roll.",
           "The dog can run.",
-          "The dog can ride."
+          "The dog can rest."
         ],
         "correctIndex": 1,
         "hint": "The dog can run.: Con chó biết chạy."
@@ -16844,7 +16844,7 @@
         "imageNames": [
           "I like fireworks.",
           "I like frogs.",
-          "I like fun."
+          "I like fish."
         ],
         "correctIndex": 1,
         "hint": "I like frogs.: Mình thích ếch."
@@ -17082,7 +17082,7 @@
         "imageNames": [
           "The mouse can run.",
           "The mouse can read.",
-          "The mouse can roar."
+          "The mouse can rest."
         ],
         "correctIndex": 0,
         "hint": "The mouse can run.: Con chuột biết chạy."
@@ -17301,7 +17301,7 @@
           ""
         ],
         "imageNames": [
-          "The rabbit can roll.",
+          "The rabbit can rest.",
           "The rabbit can run.",
           "The rabbit can read."
         ],
@@ -17371,7 +17371,7 @@
         "imageNames": [
           "I can see a pig.",
           "I can see a parrot.",
-          "I can see a picnic."
+          "I can see a puppy."
         ],
         "correctIndex": 0,
         "hint": "I can see a pig.: Mình thấy con lợn."
@@ -17505,7 +17505,7 @@
           ""
         ],
         "imageNames": [
-          "The cow can repeat.",
+          "The cow can roll.",
           "The cow can rest.",
           "The cow can run."
         ],
@@ -17556,8 +17556,8 @@
           ""
         ],
         "imageNames": [
-          "I like fun.",
-          "I like fruit.",
+          "I like frogs.",
+          "I like hippos.",
           "I like fish."
         ],
         "correctIndex": 2,
@@ -17573,7 +17573,7 @@
           ""
         ],
         "imageNames": [
-          "The pig can repeat.",
+          "The pig can roll.",
           "The pig can run.",
           "The pig can rest."
         ],
@@ -17796,7 +17796,7 @@
         "imageNames": [
           "The cat can roll.",
           "The cat can run.",
-          "The cat can roar."
+          "The cat can rest."
         ],
         "correctIndex": 1,
         "hint": "The cat can run.: Con mèo biết chạy."
@@ -18993,7 +18993,7 @@
         "imageNames": [
           "I like grey.",
           "I like giraffes.",
-          "I like glue."
+          "I like goats."
         ],
         "correctIndex": 1,
         "hint": "I like giraffes.: Mình thích hươu cao cổ."
@@ -19520,7 +19520,7 @@
         "imageNames": [
           "I like grass.",
           "I like giraffes.",
-          "I like glue."
+          "I like goats."
         ],
         "correctIndex": 1,
         "hint": "I like giraffes.: Mình thích hươu cao cổ."
@@ -19945,7 +19945,7 @@
         "imageNames": [
           "I like soup.",
           "I like snakes.",
-          "I like sand."
+          "I like spiders."
         ],
         "correctIndex": 1,
         "hint": "I like snakes.: Mình thích rắn."
@@ -25711,7 +25711,7 @@
         ],
         "imageNames": [
           "Can you swim?",
-          "Can you sail?",
+          "Can you see?",
           "Can you sleep?"
         ],
         "correctIndex": 0,
@@ -25831,7 +25831,7 @@
         "imageNames": [
           "I can help.",
           "I can hop.",
-          "I can hit."
+          "I can sit."
         ],
         "correctIndex": 1,
         "hint": "I can hop.: Mình biết nhảy lò cò."
@@ -25848,7 +25848,7 @@
         "imageNames": [
           "I can cook.",
           "I can climb.",
-          "I can clean."
+          "I can clap."
         ],
         "correctIndex": 0,
         "hint": "I can cook.: Mình biết nấu ăn."
@@ -25881,7 +25881,7 @@
         ],
         "imageNames": [
           "Can you read?",
-          "Can you race?",
+          "Can you ride?",
           "Can you run?"
         ],
         "correctIndex": 2,
@@ -26051,7 +26051,7 @@
         ],
         "imageNames": [
           "She is reading.",
-          "She is rolling.",
+          "She is ready.",
           "She is running."
         ],
         "correctIndex": 2,
@@ -26119,7 +26119,7 @@
         ],
         "imageNames": [
           "I can run.",
-          "I can repeat.",
+          "I can ride.",
           "I can read."
         ],
         "correctIndex": 2,
@@ -26154,7 +26154,7 @@
         "imageNames": [
           "Can you dance?",
           "Can you draw?",
-          "Can you drink?"
+          "Can you spell?"
         ],
         "correctIndex": 1,
         "hint": "Can you draw?: Bạn biết vẽ không?"
@@ -26186,7 +26186,7 @@
           ""
         ],
         "imageNames": [
-          "I can drink.",
+          "I can climb.",
           "I can draw.",
           "I can dance."
         ],
@@ -26203,9 +26203,9 @@
           ""
         ],
         "imageNames": [
-          "I can sleep.",
+          "I can sit.",
           "I can swim.",
-          "I can study."
+          "I can skip."
         ],
         "correctIndex": 1,
         "hint": "I can swim.: Mình biết bơi."
@@ -26256,7 +26256,7 @@
         "imageNames": [
           "Can you dance?",
           "Can you draw?",
-          "Can you drink?"
+          "Can you dive?"
         ],
         "correctIndex": 1,
         "hint": "Can you draw?: Bạn biết vẽ không?"
@@ -26339,7 +26339,7 @@
           ""
         ],
         "imageNames": [
-          "Can you hit?",
+          "Can you dive?",
           "Can you hop?",
           "Can you help?"
         ],
@@ -26460,7 +26460,7 @@
         "imageNames": [
           "I can read.",
           "I can run.",
-          "I can repeat."
+          "I can ride."
         ],
         "correctIndex": 0,
         "hint": "I can read.: Mình biết đọc."
@@ -26595,7 +26595,7 @@
         ],
         "imageNames": [
           "I can draw.",
-          "I can drink.",
+          "I can jump.",
           "I can dance."
         ],
         "correctIndex": 0,
@@ -26680,7 +26680,7 @@
         ],
         "imageNames": [
           "I can climb.",
-          "I can clean.",
+          "I can count.",
           "I can cook."
         ],
         "correctIndex": 2,
@@ -26696,7 +26696,7 @@
           ""
         ],
         "imageNames": [
-          "I can clean.",
+          "I can clap.",
           "I can climb.",
           "I can catch."
         ],
@@ -26730,7 +26730,7 @@
           ""
         ],
         "imageNames": [
-          "Can you drink?",
+          "Can you dive?",
           "Can you dance?",
           "Can you draw?"
         ],
@@ -26748,7 +26748,7 @@
         ],
         "imageNames": [
           "I can run.",
-          "I can rest.",
+          "I can ride.",
           "I can read."
         ],
         "correctIndex": 0,
@@ -30484,9 +30484,9 @@
           ""
         ],
         "imageNames": [
-          "I don't like fruit.",
+          "I don't like frogs.",
           "I don't like fish.",
-          "I don't like fun."
+          "I don't like giraffes."
         ],
         "correctIndex": 1,
         "hint": "I don't like fish.: Mình không thích con cá."
@@ -30739,7 +30739,7 @@
           ""
         ],
         "imageNames": [
-          "I don't like fun.",
+          "I don't like frogs.",
           "I don't like fish.",
           "I don't like fireworks."
         ],
@@ -32463,7 +32463,7 @@
           ""
         ],
         "imageNames": [
-          "I can see a plus.",
+          "I can see a puppy.",
           "I can see a present.",
           "I can see a party."
         ],

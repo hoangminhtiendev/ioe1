@@ -39,9 +39,9 @@
         "questionAudioUrl": "",
         "choices": [
           "A. The boy can wave.",
-          "B. The boy can watch.",
+          "B. The boy can write.",
           "C. The boy can walk.",
-          "D. The boy can wipe."
+          "D. The boy can whistle."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. The boy can walk.\n👉 The boy can walk.\nBạn trai biết đi bộ."
@@ -136,10 +136,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/theboycandraw.mp3",
         "choices": [
-          "A. The boy can drink.",
+          "A. The boy can dance.",
           "B. The boy can draw.",
-          "C. The boy can dive.",
-          "D. The boy can drop."
+          "C. The boy can write.",
+          "D. The boy can whistle."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. The boy can draw.\n👉 🎧 Bài nghe: The boy can draw.\nBạn trai biết vẽ."
@@ -220,9 +220,9 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe1/photos/thegirlcanread.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. The girl can race.",
-          "B. The girl can repeat.",
-          "C. The girl can rest.",
+          "A. The girl can run.",
+          "B. The girl can ride.",
+          "C. The girl can climb.",
           "D. The girl can read."
         ],
         "correctAnswerIndex": 3,
@@ -290,10 +290,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/theboycanclap.mp3",
         "choices": [
-          "A. The boy can cry.",
+          "A. The boy can climb.",
           "B. The boy can count.",
           "C. The boy can clap.",
-          "D. The boy can call."
+          "D. The boy can cook."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. The boy can clap.\n👉 🎧 Bài nghe: The boy can clap.\nBạn trai biết vỗ tay."
@@ -388,10 +388,10 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe1/photos/theboycandraw.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. The boy can dig.",
+          "A. The boy can dance.",
           "B. The boy can draw.",
-          "C. The boy can dress.",
-          "D. The boy can dive."
+          "C. The boy can swim.",
+          "D. The boy can count."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. The boy can draw.\n👉 The boy can draw.\nBạn trai biết vẽ."
@@ -416,7 +416,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/theboycancount.mp3",
         "choices": [
-          "A. The boy can chat.",
+          "A. The boy can cook.",
           "B. The boy can clap.",
           "C. The boy can copy.",
           "D. The boy can count."
@@ -585,7 +585,7 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/theboycanwalk.mp3",
         "choices": [
           "A. The boy can walk.",
-          "B. The boy can wipe.",
+          "B. The boy can whistle.",
           "C. The boy can wave.",
           "D. The boy can wait."
         ],
@@ -1126,7 +1126,7 @@
           "A. This is my paper.",
           "B. This is my pencil.",
           "C. This is my picture.",
-          "D. This is my papaya."
+          "D. This is my pen."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. This is my pencil.\n👉 This is my pencil.\nĐây là bút chì của mình."
@@ -1671,7 +1671,7 @@
         "choices": [
           "A. This is my neck.",
           "B. This is my nose.",
-          "C. This is my nest.",
+          "C. This is my pencil case.",
           "D. This is my notebook."
         ],
         "correctAnswerIndex": 3,
@@ -1872,9 +1872,9 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe1/photos/theballoonispink.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. The balloon is plus.",
+          "A. The balloon is orange.",
           "B. The balloon is pink.",
-          "C. The balloon is present.",
+          "C. The balloon is black.",
           "D. The balloon is purple."
         ],
         "correctAnswerIndex": 1,
@@ -3706,7 +3706,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/mybrotheristall.mp3",
         "choices": [
-          "A. My brother is top.",
+          "A. My brother is thin.",
           "B. My brother is two.",
           "C. My brother is tired.",
           "D. My brother is tall."
@@ -3722,7 +3722,7 @@
         "choices": [
           "A. Dad is dancing.",
           "B. Dad is driving.",
-          "C. Dad is dropping.",
+          "C. Dad is digging.",
           "D. Dad is drawing."
         ],
         "correctAnswerIndex": 3,
@@ -3945,7 +3945,7 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/mysisteristall.mp3",
         "choices": [
           "A. My sister is tired.",
-          "B. My sister is top.",
+          "B. My sister is thin.",
           "C. My sister is tall.",
           "D. My sister is thirsty."
         ],
@@ -3972,10 +3972,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/ilovemyfather.mp3",
         "choices": [
-          "A. I love my flag.",
-          "B. I love my frog.",
+          "A. I love my fisherman.",
+          "B. I love my footballer.",
           "C. I love my father.",
-          "D. I love my family."
+          "D. I love my florist."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. I love my father.\n👉 🎧 Bài nghe: I love my father.\nMình yêu bố của mình."
@@ -3987,7 +3987,7 @@
         "questionAudioUrl": "",
         "choices": [
           "A. Dad is riding.",
-          "B. Dad is rolling.",
+          "B. Dad is ringing.",
           "C. Dad is reading.",
           "D. Dad is running."
         ],
@@ -4290,7 +4290,7 @@
           "A. This is my notebook.",
           "B. This is my neck.",
           "C. This is my nose.",
-          "D. This is my nest."
+          "D. This is my knee."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. This is my nose.\n👉 🎧 Bài nghe: This is my nose.\nĐây là cái mũi của mình."
@@ -4330,7 +4330,7 @@
         "questionAudioUrl": "",
         "choices": [
           "A. I can touch my head.",
-          "B. I can touch my hen.",
+          "B. I can touch my ears.",
           "C. I can touch my hand.",
           "D. I can touch my hair."
         ],
@@ -4413,9 +4413,9 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe1/photos/touchyournose.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. Touch your nest.",
+          "A. Touch your tummy.",
           "B. Touch your neck.",
-          "C. Touch your notebook.",
+          "C. Touch your thumb.",
           "D. Touch your nose."
         ],
         "correctAnswerIndex": 3,
@@ -4553,8 +4553,8 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/icanstampmyfeet.mp3",
         "choices": [
-          "A. I can stamp my four.",
-          "B. I can stamp my five.",
+          "A. I can stamp my fingers.",
+          "B. I can stamp my arms.",
           "C. I can stamp my feet.",
           "D. I can stamp my face."
         ],
@@ -4595,9 +4595,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/icanbrushmyteeth.mp3",
         "choices": [
-          "A. I can brush my turtle.",
-          "B. I can brush my turkey.",
-          "C. I can brush my tortoise.",
+          "A. I can brush my toes.",
+          "B. I can brush my thumbs.",
+          "C. I can brush my feet.",
           "D. I can brush my teeth."
         ],
         "correctAnswerIndex": 3,
@@ -4667,7 +4667,7 @@
         "choices": [
           "A. Touch your hand.",
           "B. Touch your hair.",
-          "C. Touch your horse.",
+          "C. Touch your moustache.",
           "D. Touch your head."
         ],
         "correctAnswerIndex": 1,
@@ -4707,7 +4707,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/touchyourhead.mp3",
         "choices": [
-          "A. Touch your hen.",
+          "A. Touch your elbow.",
           "B. Touch your head.",
           "C. Touch your hair.",
           "D. Touch your hand."
@@ -4835,7 +4835,7 @@
         "choices": [
           "A. Touch your hair.",
           "B. Touch your head.",
-          "C. Touch your helmet.",
+          "C. Touch your lips.",
           "D. Touch your hand."
         ],
         "correctAnswerIndex": 1,
@@ -4864,7 +4864,7 @@
           "A. I can wash my foot.",
           "B. I can wash my fingers.",
           "C. I can wash my face.",
-          "D. I can wash my four."
+          "D. I can wash my feet."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. I can wash my face.\n👉 🎧 Bài nghe: I can wash my face.\nMình có thể rửa mặt."
@@ -4931,8 +4931,8 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe1/photos/touchyourfoot.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. Touch your flag.",
-          "B. Touch your fox.",
+          "A. Touch your feet.",
+          "B. Touch your fingers.",
           "C. Touch your foot.",
           "D. Touch your face."
         ],
@@ -5001,8 +5001,8 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe1/photos/icanstampmyfeet.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. I can stamp my father.",
-          "B. I can stamp my fox.",
+          "A. I can stamp my fingers.",
+          "B. I can stamp my thumbs.",
           "C. I can stamp my face.",
           "D. I can stamp my feet."
         ],
@@ -5982,8 +5982,8 @@
         "questionAudioUrl": "",
         "choices": [
           "A. The cow can row.",
-          "B. The cow can roll.",
-          "C. The cow can rest.",
+          "B. The cow can rest.",
+          "C. The cow can roll.",
           "D. The cow can run."
         ],
         "correctAnswerIndex": 3,
@@ -6095,8 +6095,8 @@
         "choices": [
           "A. The pig can run.",
           "B. The pig can row.",
-          "C. The pig can roar.",
-          "D. The pig can roll."
+          "C. The pig can roll.",
+          "D. The pig can rest."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. The pig can run.\n👉 🎧 Bài nghe: The pig can run.\nCon lợn biết chạy."
@@ -6262,9 +6262,9 @@
         "questionAudioUrl": "",
         "choices": [
           "A. The cat can run.",
-          "B. The cat can ride.",
-          "C. The cat can race.",
-          "D. The cat can roar."
+          "B. The cat can roll.",
+          "C. The cat can rest.",
+          "D. The cat can climb."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. The cat can run.\n👉 The cat can run.\nCon mèo biết chạy."
@@ -6275,9 +6275,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/themousecanrun.mp3",
         "choices": [
-          "A. The mouse can ride.",
+          "A. The mouse can rest.",
           "B. The mouse can read.",
-          "C. The mouse can rest.",
+          "C. The mouse can ride.",
           "D. The mouse can run."
         ],
         "correctAnswerIndex": 3,
@@ -6289,9 +6289,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/ilikefish.mp3",
         "choices": [
-          "A. I like fun.",
+          "A. I like frogs.",
           "B. I like fish.",
-          "C. I like fruit.",
+          "C. I like leopards.",
           "D. I like fireworks."
         ],
         "correctAnswerIndex": 1,
@@ -6318,9 +6318,9 @@
         "questionAudioUrl": "",
         "choices": [
           "A. The pig can run.",
-          "B. The pig can roar.",
+          "B. The pig can roll.",
           "C. The pig can row.",
-          "D. The pig can ride."
+          "D. The pig can rest."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. The pig can run.\n👉 The pig can run.\nCon lợn biết chạy."
@@ -6361,8 +6361,8 @@
         "choices": [
           "A. The dog can run.",
           "B. The dog can rest.",
-          "C. The dog can read.",
-          "D. The dog can roll."
+          "C. The dog can roll.",
+          "D. The dog can run fast."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. The dog can run.\n👉 The dog can run.\nCon chó biết chạy."
@@ -6416,8 +6416,8 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/ilikefrogs.mp3",
         "choices": [
           "A. I like fireworks.",
-          "B. I like fun.",
-          "C. I like fruit.",
+          "B. I like fish.",
+          "C. I like cows.",
           "D. I like frogs."
         ],
         "correctAnswerIndex": 3,
@@ -9071,7 +9071,7 @@
           "A. This is my globe.",
           "B. This is my game.",
           "C. This is my garden.",
-          "D. This is my goal."
+          "D. This is my kitchen."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. This is my garden.\n👉 🎧 Bài nghe: This is my garden.\nĐây là khu vườn của mình."
@@ -9328,8 +9328,8 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/heisdancing.mp3",
         "choices": [
           "A. He is dancing.",
-          "B. He is dropping.",
-          "C. He is dreaming.",
+          "B. He is diving.",
+          "C. He is drinking.",
           "D. He is drawing."
         ],
         "correctAnswerIndex": 0,
@@ -9358,7 +9358,7 @@
           "A. She is resting.",
           "B. She is reading.",
           "C. She is running.",
-          "D. She is rolling."
+          "D. She is racing."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. She is reading.\n👉 🎧 Bài nghe: She is reading.\nBạn ấy đang đọc."
@@ -9567,8 +9567,8 @@
         "choices": [
           "A. I can swim.",
           "B. I can stop.",
-          "C. I can sleep.",
-          "D. I can start."
+          "C. I can sing.",
+          "D. I can see."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. I can swim.\n👉 🎧 Bài nghe: I can swim.\nMình biết bơi."
@@ -9651,7 +9651,7 @@
         "choices": [
           "A. He is drinking.",
           "B. He is drawing.",
-          "C. He is dreaming.",
+          "C. He is digging.",
           "D. He is dancing."
         ],
         "correctAnswerIndex": 0,
@@ -9819,7 +9819,7 @@
         "choices": [
           "A. Can you swim?",
           "B. Can you speak?",
-          "C. Can you smell?",
+          "C. Can you spell?",
           "D. Can you sleep?"
         ],
         "correctAnswerIndex": 0,
@@ -9932,7 +9932,7 @@
           "A. She is running.",
           "B. She is riding.",
           "C. She is reading.",
-          "D. She is rolling."
+          "D. She is resting."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. She is running.\n👉 She is running.\nBạn ấy đang chạy."
@@ -10027,10 +10027,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/icanhop.mp3",
         "choices": [
-          "A. I can hide.",
-          "B. I can hug.",
+          "A. I can help.",
+          "B. I can juggle.",
           "C. I can hop.",
-          "D. I can hit."
+          "D. I can whistle."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. I can hop.\n👉 🎧 Bài nghe: I can hop.\nMình biết nhảy lò cò."
@@ -10042,7 +10042,7 @@
         "questionAudioUrl": "",
         "choices": [
           "A. He is dancing.",
-          "B. He is dropping.",
+          "B. He is diving.",
           "C. He is drawing.",
           "D. He is digging."
         ],
@@ -10125,9 +10125,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/sheisrunning.mp3",
         "choices": [
-          "A. She is repeating.",
+          "A. She is rowing.",
           "B. She is reading.",
-          "C. She is rowing.",
+          "C. She is rising.",
           "D. She is running."
         ],
         "correctAnswerIndex": 3,
@@ -10398,7 +10398,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe1/audios/imwearingadress.mp3",
         "choices": [
-          "A. I'm wearing a nine.",
+          "A. I'm wearing a cap.",
           "B. I'm wearing a top.",
           "C. I'm wearing a belt.",
           "D. I'm wearing a dress."
@@ -10933,7 +10933,7 @@
           "A. I'm wearing a scarf.",
           "B. I'm wearing a sweater.",
           "C. I'm wearing a skirt.",
-          "D. I'm wearing a seven."
+          "D. I'm wearing a shirt."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. I'm wearing a skirt.\n👉 🎧 Bài nghe: I'm wearing a skirt.\nMình đang mặc chân váy."
